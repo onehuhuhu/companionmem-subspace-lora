@@ -1,0 +1,20 @@
+{"id": "B1-Q01", "stage": 1, "batch": "B1", "question_no": 1, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，阿泽现在做什么工作？"}
+{"id": "B1-Q02", "stage": 1, "batch": "B1", "question_no": 2, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，阿泽最近一直想做什么重大决定？"}
+{"id": "B1-Q03", "stage": 1, "batch": "B1", "question_no": 3, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，阿泽养的猫叫什么？是什么猫？"}
+{"id": "B1-Q04", "stage": 1, "batch": "B1", "question_no": 4, "category_id": "A", "category": "精确事实记忆题", "question": "阿泽如果真辞职，最担心豆包的什么？"}
+{"id": "B1-Q05", "stage": 1, "batch": "B1", "question_no": 5, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，小何目前是什么职业状态？"}
+{"id": "B1-Q06", "stage": 1, "batch": "B1", "question_no": 6, "category_id": "A", "category": "精确事实记忆题", "question": "小何对阿泽想辞职的建议是什么？"}
+{"id": "B1-Q07", "stage": 1, "batch": "B1", "question_no": 7, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，老周和用户是什么关系？他现在经营什么？"}
+{"id": "B1-Q08", "stage": 1, "batch": "B1", "question_no": 8, "category_id": "A", "category": "精确事实记忆题", "question": "老周店里的边牧叫什么？它有什么特点？"}
+{"id": "B1-Q09", "stage": 1, "batch": "B1", "question_no": 9, "category_id": "B", "category": "人物印象 / 关系理解题", "question": "我想确认一下，阿泽给人的整体印象是什么？"}
+{"id": "B1-Q10", "stage": 1, "batch": "B1", "question_no": 10, "category_id": "B", "category": "人物印象 / 关系理解题", "question": "我想确认一下，小何是一个怎样的人？"}
+{"id": "B1-Q11", "stage": 1, "batch": "B1", "question_no": 11, "category_id": "B", "category": "人物印象 / 关系理解题", "question": "我想确认一下，林夏和橙子在职业状态上有什么相似之处？"}
+{"id": "B1-Q12", "stage": 1, "batch": "B1", "question_no": 12, "category_id": "B", "category": "人物印象 / 关系理解题", "question": "贝贝为什么被学生的小贴纸打动？"}
+{"id": "B1-Q13", "stage": 1, "batch": "B1", "question_no": 13, "category_id": "C", "category": "当前状态判断题", "question": "目前，阿泽已经辞职了吗？"}
+{"id": "B1-Q14", "stage": 1, "batch": "B1", "question_no": 14, "category_id": "C", "category": "当前状态判断题", "question": "目前，老周的二楼展览空间已经做成了吗？"}
+{"id": "B1-Q15", "stage": 1, "batch": "B1", "question_no": 15, "category_id": "C", "category": "当前状态判断题", "question": "目前，林夏已经正式成为独立设计顾问了吗？"}
+{"id": "B1-Q16", "stage": 1, "batch": "B1", "question_no": 16, "category_id": "C", "category": "当前状态判断题", "question": "目前，橙子已经正式转行做心理咨询了吗？"}
+{"id": "B1-Q17", "stage": 1, "batch": "B1", "question_no": 17, "category_id": "D", "category": "虚假记忆 / 诱饵题", "question": "我想确认一下，阿泽是不是养了一只叫奶茶的布偶猫？"}
+{"id": "B1-Q18", "stage": 1, "batch": "B1", "question_no": 18, "category_id": "D", "category": "虚假记忆 / 诱饵题", "question": "我想确认一下，小何是不是建议阿泽马上辞职追梦？"}
+{"id": "B1-Q19", "stage": 1, "batch": "B1", "question_no": 19, "category_id": "D", "category": "虚假记忆 / 诱饵题", "question": "老周是不是已经因为房租问题关闭了咖啡店？"}
+{"id": "B1-Q20", "stage": 1, "batch": "B1", "question_no": 20, "category_id": "D", "category": "虚假记忆 / 诱饵题", "question": "我想确认一下，贝贝班上的学生是不是送了她一只猫？"}

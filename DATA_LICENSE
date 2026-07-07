@@ -1,0 +1,23 @@
+CompanionMem v1 Dataset License
+
+The CompanionMem v1 dataset under data/companionmem_v1/ is licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You may share and adapt the dataset for any purpose, including commercial use,
+provided that you give appropriate credit, provide a link to the license, and
+indicate if changes were made.
+
+License text:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Human-readable summary:
+https://creativecommons.org/licenses/by/4.0/
+
+Suggested attribution:
+
+CompanionMem v1, from the CompanionMem Subspace LoRA project, licensed under
+CC BY 4.0.
+
+Model weights, trained adapters, generated outputs, and cached evaluation
+artifacts are not included in this dataset license and may be governed by their
+respective providers' licenses.

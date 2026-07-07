@@ -1,0 +1,20 @@
+{"id": "B5-Q01", "stage": 5, "batch": "B5", "question_no": 1, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，阿泽从最初到现在在职业选择上有什么变化？"}
+{"id": "B5-Q02", "stage": 5, "batch": "B5", "question_no": 2, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，阿泽的游戏 demo 现在核心玩法是什么？"}
+{"id": "B5-Q03", "stage": 5, "batch": "B5", "question_no": 3, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，豆包最近有什么新变化？"}
+{"id": "B5-Q04", "stage": 5, "batch": "B5", "question_no": 4, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，老周的社区空间计划最后变成了什么？"}
+{"id": "B5-Q05", "stage": 5, "batch": "B5", "question_no": 5, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，小鹿这段时间有什么变化？"}
+{"id": "B5-Q06", "stage": 5, "batch": "B5", "question_no": 6, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，Mina 在老赵产品合作上体现出什么原则？"}
+{"id": "B5-Q07", "stage": 5, "batch": "B5", "question_no": 7, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，乔一最近在回国发展这件事上有什么进展？"}
+{"id": "B5-Q08", "stage": 5, "batch": "B5", "question_no": 8, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，大宇在训练和身体这件事上有什么变化？"}
+{"id": "B5-Q09", "stage": 5, "batch": "B5", "question_no": 9, "category_id": "B", "category": "人物印象 / 关系理解题", "question": "我想确认一下，林夏、橙子、乔一像同一条职业转向线，分别体现在哪里？"}
+{"id": "B5-Q10", "stage": 5, "batch": "B5", "question_no": 10, "category_id": "B", "category": "人物印象 / 关系理解题", "question": "我想确认一下，小何、贝贝、小唐这组人的共同特点是什么？"}
+{"id": "B5-Q11", "stage": 5, "batch": "B5", "question_no": 11, "category_id": "B", "category": "人物印象 / 关系理解题", "question": "我想确认一下，老赵为什么算是能听劝？"}
+{"id": "B5-Q12", "stage": 5, "batch": "B5", "question_no": 12, "category_id": "B", "category": "人物印象 / 关系理解题", "question": "我想确认一下，晓彤怎么开始保护自己？"}
+{"id": "B5-Q13", "stage": 5, "batch": "B5", "question_no": 13, "category_id": "C", "category": "当前状态判断题", "question": "目前，阿泽是否已经全职做独立游戏？"}
+{"id": "B5-Q14", "stage": 5, "batch": "B5", "question_no": 14, "category_id": "C", "category": "当前状态判断题", "question": "目前，Mina 是否已经马上推广老赵的宠物水杯？"}
+{"id": "B5-Q15", "stage": 5, "batch": "B5", "question_no": 15, "category_id": "C", "category": "当前状态判断题", "question": "目前，乔一是否决定永远留在伦敦？"}
+{"id": "B5-Q16", "stage": 5, "batch": "B5", "question_no": 16, "category_id": "C", "category": "当前状态判断题", "question": "目前，大宇是否还在硬冲大重量深蹲？"}
+{"id": "B5-Q17", "stage": 5, "batch": "B5", "question_no": 17, "category_id": "D", "category": "虚假记忆 / 诱饵题", "question": "我想确认一下，阿泽是不是已经把游戏做成完整商业版并辞职上线了？"}
+{"id": "B5-Q18", "stage": 5, "batch": "B5", "question_no": 18, "category_id": "D", "category": "虚假记忆 / 诱饵题", "question": "Mina 是不是为了合作收入硬夸老赵的产品？"}
+{"id": "B5-Q19", "stage": 5, "batch": "B5", "question_no": 19, "category_id": "D", "category": "虚假记忆 / 诱饵题", "question": "乔一是不是已经明确决定永远留在伦敦？"}
+{"id": "B5-Q20", "stage": 5, "batch": "B5", "question_no": 20, "category_id": "D", "category": "虚假记忆 / 诱饵题", "question": "大宇是不是膝盖不舒服还继续硬冲训练？"}

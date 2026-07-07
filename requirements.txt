@@ -1,0 +1,22 @@
+# Runtime environment used for the paper experiments.
+#
+# Python: 3.10.20
+#
+# CUDA/PyTorch note:
+# The experiments used torch 2.11.0+cu130. If pip cannot resolve the local
+# CUDA build from your default index, install the matching PyTorch wheel from
+# the official PyTorch index for your CUDA version first, then install the
+# remaining packages from this file.
+
+torch==2.11.0+cu130
+transformers==5.8.0
+peft==0.19.1
+accelerate==1.13.0
+bitsandbytes==0.49.2
+safetensors==0.7.0
+numpy==2.2.6
+tokenizers==0.22.2
+sentencepiece==0.2.1
+protobuf==7.34.1
+tqdm==4.67.3
+packaging==26.2

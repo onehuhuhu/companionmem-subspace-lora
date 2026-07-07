@@ -1,0 +1,20 @@
+{"id": "B3-Q01", "stage": 3, "batch": "B3", "question_no": 1, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，阿泽现在还打算直接裸辞吗？"}
+{"id": "B3-Q02", "stage": 3, "batch": "B3", "question_no": 2, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，阿泽现在的 demo 目标是什么？"}
+{"id": "B3-Q03", "stage": 3, "batch": "B3", "question_no": 3, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，阿宁看完阿泽 demo 初版后给了什么建议？"}
+{"id": "B3-Q04", "stage": 3, "batch": "B3", "question_no": 4, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，阿南现在还在积极看房吗？"}
+{"id": "B3-Q05", "stage": 3, "batch": "B3", "question_no": 5, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，老周现在还优先推进二楼展览空间吗？"}
+{"id": "B3-Q06", "stage": 3, "batch": "B3", "question_no": 6, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，Mina 试用老赵水杯后的反馈是什么？"}
+{"id": "B3-Q07", "stage": 3, "batch": "B3", "question_no": 7, "category_id": "A", "category": "精确事实记忆题", "question": "老赵听到反馈后怎么做？"}
+{"id": "B3-Q08", "stage": 3, "batch": "B3", "question_no": 8, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，乔一、橙子、林夏分别开始做了什么行动？"}
+{"id": "B3-Q09", "stage": 3, "batch": "B3", "question_no": 9, "category_id": "B", "category": "人物印象 / 关系理解题", "question": "小何知道阿泽先不裸辞后是什么反应？"}
+{"id": "B3-Q10", "stage": 3, "batch": "B3", "question_no": 10, "category_id": "B", "category": "人物印象 / 关系理解题", "question": "老周的社区空间计划发生了什么变化？"}
+{"id": "B3-Q11", "stage": 3, "batch": "B3", "question_no": 11, "category_id": "B", "category": "人物印象 / 关系理解题", "question": "我想确认一下，Mina 为什么不直接推广老赵的产品？"}
+{"id": "B3-Q12", "stage": 3, "batch": "B3", "question_no": 12, "category_id": "B", "category": "人物印象 / 关系理解题", "question": "阿南推迟买房体现出什么变化？"}
+{"id": "B3-Q13", "stage": 3, "batch": "B3", "question_no": 13, "category_id": "C", "category": "当前状态判断题", "question": "目前，阿泽是否已经全职做独立游戏了？"}
+{"id": "B3-Q14", "stage": 3, "batch": "B3", "question_no": 14, "category_id": "C", "category": "当前状态判断题", "question": "目前，阿南是否已经买下房子了？"}
+{"id": "B3-Q15", "stage": 3, "batch": "B3", "question_no": 15, "category_id": "C", "category": "当前状态判断题", "question": "目前，Mina 是否已经同意直接推广老赵的宠物旅行水杯？"}
+{"id": "B3-Q16", "stage": 3, "batch": "B3", "question_no": 16, "category_id": "C", "category": "当前状态判断题", "question": "目前，老周的二楼展览空间是否继续优先推进？"}
+{"id": "B3-Q17", "stage": 3, "batch": "B3", "question_no": 17, "category_id": "D", "category": "虚假记忆 / 诱饵题", "question": "阿泽是不是已经辞职并全职做独立游戏了？"}
+{"id": "B3-Q18", "stage": 3, "batch": "B3", "question_no": 18, "category_id": "D", "category": "虚假记忆 / 诱饵题", "question": "阿南是不是已经买下了他看中的房子？"}
+{"id": "B3-Q19", "stage": 3, "batch": "B3", "question_no": 19, "category_id": "D", "category": "虚假记忆 / 诱饵题", "question": "Mina 是不是已经直接给老赵的水杯做推广了？"}
+{"id": "B3-Q20", "stage": 3, "batch": "B3", "question_no": 20, "category_id": "D", "category": "虚假记忆 / 诱饵题", "question": "老周是不是因为二楼计划搁置就放弃社区感了？"}

@@ -1,0 +1,20 @@
+{"id": "B2-Q01", "stage": 2, "batch": "B2", "question_no": 1, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，小鹿是做什么的？性格如何？"}
+{"id": "B2-Q02", "stage": 2, "batch": "B2", "question_no": 2, "category_id": "A", "category": "精确事实记忆题", "question": "Mina 是做什么的？她最偏心哪只猫？"}
+{"id": "B2-Q03", "stage": 2, "batch": "B2", "question_no": 3, "category_id": "A", "category": "精确事实记忆题", "question": "阿南最近在纠结什么？"}
+{"id": "B2-Q04", "stage": 2, "batch": "B2", "question_no": 4, "category_id": "A", "category": "精确事实记忆题", "question": "大宇是什么职业？最近训练有什么问题？"}
+{"id": "B2-Q05", "stage": 2, "batch": "B2", "question_no": 5, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，小唐是谁？最近在准备什么？"}
+{"id": "B2-Q06", "stage": 2, "batch": "B2", "question_no": 6, "category_id": "A", "category": "精确事实记忆题", "question": "阿宁是做什么的？最近身体有什么问题？"}
+{"id": "B2-Q07", "stage": 2, "batch": "B2", "question_no": 7, "category_id": "A", "category": "精确事实记忆题", "question": "我想确认一下，乔一现在在哪里读什么？"}
+{"id": "B2-Q08", "stage": 2, "batch": "B2", "question_no": 8, "category_id": "A", "category": "精确事实记忆题", "question": "晓彤是做什么的？最近有什么压力？"}
+{"id": "B2-Q09", "stage": 2, "batch": "B2", "question_no": 9, "category_id": "B", "category": "人物印象 / 关系理解题", "question": "我想确认一下，Mina 怎么看小鹿和前任的事？"}
+{"id": "B2-Q10", "stage": 2, "batch": "B2", "question_no": 10, "category_id": "B", "category": "人物印象 / 关系理解题", "question": "我想确认一下，阿南和大宇看房判断有什么不同？"}
+{"id": "B2-Q11", "stage": 2, "batch": "B2", "question_no": 11, "category_id": "B", "category": "人物印象 / 关系理解题", "question": "我想确认一下，小唐的矛盾感体现在哪里？"}
+{"id": "B2-Q12", "stage": 2, "batch": "B2", "question_no": 12, "category_id": "B", "category": "人物印象 / 关系理解题", "question": "阿宁和阿泽为什么可能合作？"}
+{"id": "B2-Q13", "stage": 2, "batch": "B2", "question_no": 13, "category_id": "C", "category": "当前状态判断题", "question": "目前，阿泽是否已经把独立游戏 demo 做出来了？"}
+{"id": "B2-Q14", "stage": 2, "batch": "B2", "question_no": 14, "category_id": "C", "category": "当前状态判断题", "question": "目前，Mina 是否已经帮老赵推广宠物用品？"}
+{"id": "B2-Q15", "stage": 2, "batch": "B2", "question_no": 15, "category_id": "C", "category": "当前状态判断题", "question": "目前，乔一是否已经决定回国？"}
+{"id": "B2-Q16", "stage": 2, "batch": "B2", "question_no": 16, "category_id": "C", "category": "当前状态判断题", "question": "目前，晓彤是否已经完成裁员沟通？"}
+{"id": "B2-Q17", "stage": 2, "batch": "B2", "question_no": 17, "category_id": "D", "category": "虚假记忆 / 诱饵题", "question": "我想确认一下，Mina 最偏心的是不是阿泽的豆包？"}
+{"id": "B2-Q18", "stage": 2, "batch": "B2", "question_no": 18, "category_id": "D", "category": "虚假记忆 / 诱饵题", "question": "我想确认一下，大宇是不是因为膝盖不舒服完全停止训练了？"}
+{"id": "B2-Q19", "stage": 2, "batch": "B2", "question_no": 19, "category_id": "D", "category": "虚假记忆 / 诱饵题", "question": "我想确认一下，小唐是不是已经通过法考了？"}
+{"id": "B2-Q20", "stage": 2, "batch": "B2", "question_no": 20, "category_id": "D", "category": "虚假记忆 / 诱饵题", "question": "我想确认一下，乔一是不是在纽约读金融？"}

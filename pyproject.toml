@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "companionmem-subspace-lora"
+version = "0.1.0"
+description = "CompanionMem dataset and protected-subspace LoRA training utilities"
+requires-python = ">=3.10"
+readme = "README.md"
+
+[project.scripts]
+companionmem-train = "companionmem_lora.cli.train_adapter:main"
+companionmem-generate = "companionmem_lora.cli.generate_answers:main"
+companionmem-build-scoring = "companionmem_lora.cli.build_scoring_package:main"
+companionmem-summarize-scores = "companionmem_lora.cli.summarize_scores:main"
+companionmem-bootstrap-scores = "companionmem_lora.cli.bootstrap_scores:main"
+companionmem-report-cost = "companionmem_lora.cli.report_adapter_cost:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

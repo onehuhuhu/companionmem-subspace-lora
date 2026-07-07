@@ -1,0 +1,11 @@
+CompanionMem Subspace LoRA
+
+This repository contains:
+
+- Source code licensed under the Apache License, Version 2.0. See LICENSE.
+- CompanionMem v1 dataset files under data/companionmem_v1/, licensed under
+  Creative Commons Attribution 4.0 International (CC BY 4.0). See DATA_LICENSE.
+
+Model weights, trained adapters, checkpoints, generated outputs, cached
+benchmark responses, and third-party benchmark datasets are not included.
+They are governed by their original providers' licenses and terms of use.
